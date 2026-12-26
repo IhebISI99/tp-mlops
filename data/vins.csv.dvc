@@ -1,0 +1,5 @@
+outs:
+- md5: 90b67706c3dbf0dfe7235bc08d17a773
+  size: 12261
+  hash: md5
+  path: vins.csv
